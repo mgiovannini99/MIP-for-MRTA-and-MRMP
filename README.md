@@ -4,5 +4,17 @@ The thesis investigates the application of Mixed-Integer Programming (MIP) to Mu
 The proposed modular framework integrates centralized and distributed task and offset assignment, RRT* global path planning, and MPC-MIQCP for local motion planning, control, and collision avoidance. The distributed assignment approach is based on the Alternating Direction Method of Multipliers (ADMM).
 The proposed framework was evaluated through Python simulations, ROS 2/Gazebo simulations, and real-world multi-robot experiments.
 
+## ROS2 Simulation
+https://github.com/user-attachments/assets/0c9f701a-f569-4384-a4ac-85fb22be4908
+
 ## Experimental Videos
-The `Videos` folder contains video recordings of the two real-world experiments presented in the thesis. Both videos are available for download as supplementary material.
+Experiment 1
+
+https://github.com/user-attachments/assets/3296f318-8740-42fe-ada9-2a4c4637b7e7
+
+Experiment 2
+
+https://github.com/user-attachments/assets/5c38543e-3fb7-4187-885c-1d7c97095983
+
+
+
